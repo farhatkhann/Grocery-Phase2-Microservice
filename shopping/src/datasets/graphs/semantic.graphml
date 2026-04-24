@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d3" for="node" attr.name="intent" attr.type="string" />
+  <key id="d2" for="node" attr.name="name" attr.type="string" />
+  <key id="d1" for="node" attr.name="node_type" attr.type="string" />
+  <key id="d0" for="graph" attr.name="name" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="FUNC::POSTOrder">
+      <data key="d1">Function</data>
+      <data key="d2">POSTOrder</data>
+      <data key="d3">Create</data>
+    </node>
+    <node id="ENTITY::Order">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Order</data>
+    </node>
+    <node id="ROLE::Create">
+      <data key="d1">BusinessRole</data>
+      <data key="d2">Create</data>
+    </node>
+    <node id="FUNC::GETOrders">
+      <data key="d1">Function</data>
+      <data key="d2">GETOrders</data>
+      <data key="d3">Read</data>
+    </node>
+    <node id="ROLE::Read">
+      <data key="d1">BusinessRole</data>
+      <data key="d2">Read</data>
+    </node>
+    <node id="FUNC::PUTCart">
+      <data key="d1">Function</data>
+      <data key="d2">PUTCart</data>
+      <data key="d3">Update</data>
+    </node>
+    <node id="ENTITY::Cart">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Cart</data>
+    </node>
+    <node id="ROLE::Update">
+      <data key="d1">BusinessRole</data>
+      <data key="d2">Update</data>
+    </node>
+    <node id="FUNC::DELETECartId">
+      <data key="d1">Function</data>
+      <data key="d2">DELETECartId</data>
+      <data key="d3">Delete</data>
+    </node>
+    <node id="ROLE::Delete">
+      <data key="d1">BusinessRole</data>
+      <data key="d2">Delete</data>
+    </node>
+    <node id="FUNC::GETCart">
+      <data key="d1">Function</data>
+      <data key="d2">GETCart</data>
+      <data key="d3">Read</data>
+    </node>
+    <node id="FUNC::GETWhoami">
+      <data key="d1">Function</data>
+      <data key="d2">GETWhoami</data>
+      <data key="d3">Read</data>
+    </node>
+    <node id="ENTITY::Whoami">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Whoami</data>
+    </node>
+    <edge source="FUNC::POSTOrder" target="ENTITY::Order" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::POSTOrder" target="ROLE::Create" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::GETOrders" target="ENTITY::Order" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::GETOrders" target="ROLE::Read" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::PUTCart" target="ENTITY::Cart" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::PUTCart" target="ROLE::Update" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::DELETECartId" target="ENTITY::Cart" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::DELETECartId" target="ROLE::Delete" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::GETCart" target="ENTITY::Cart" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::GETCart" target="ROLE::Read" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::GETWhoami" target="ENTITY::Whoami" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::GETWhoami" target="ROLE::Read" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <data key="d0">SemanticGraph</data>
+  </graph>
+</graphml>

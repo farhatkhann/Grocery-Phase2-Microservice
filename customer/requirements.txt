@@ -1,0 +1,9 @@
+rdflib
+matplotlib
+networkx
+numpy
+sentence-transformers
+hdbscan
+umap-learn
+matplotlib
+scikit-learn

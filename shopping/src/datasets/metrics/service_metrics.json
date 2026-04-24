@@ -1,0 +1,23 @@
+{
+  "OrderService": {
+    "Ca": 0,
+    "Ce": 0,
+    "Instability": 0,
+    "Cohesion": 0.4,
+    "Depends_On": []
+  },
+  "CartService": {
+    "Ca": 0,
+    "Ce": 0,
+    "Instability": 0,
+    "Cohesion": 0.6,
+    "Depends_On": []
+  },
+  "UnassignedService": {
+    "Ca": 0,
+    "Ce": 0,
+    "Instability": 0,
+    "Cohesion": 1.0,
+    "Depends_On": []
+  }
+}

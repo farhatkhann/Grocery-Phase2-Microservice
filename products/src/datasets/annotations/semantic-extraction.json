@@ -1,0 +1,217 @@
+[
+  {
+    "function": "CreateProduct",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Promise",
+    "calls": [
+      "service.CreateProduct",
+      "res.json"
+    ],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Create",
+    "domain_entity": "Product",
+    "intent": "Create",
+    "http_method": "POST",
+    "route": "/product/create",
+    "source_file": "src\\api\\products.js"
+  },
+  {
+    "function": "GetProductsByCategory",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Promise",
+    "calls": [
+      "service.GetProductsByCategory",
+      "res.status(200).json",
+      "res.status",
+      "res.status(404).json"
+    ],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Category",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/category/:type",
+    "source_file": "src\\api\\products.js"
+  },
+  {
+    "function": "GetProductDescription",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Promise",
+    "calls": [
+      "service.GetProductDescription",
+      "res.status(200).json",
+      "res.status",
+      "res.status(404).json"
+    ],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Common",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/:id",
+    "source_file": "src\\api\\products.js"
+  },
+  {
+    "function": "GetSelectedProducts",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Promise",
+    "calls": [
+      "service.GetSelectedProducts",
+      "res.status(200).json",
+      "res.status"
+    ],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Create",
+    "domain_entity": "Ids",
+    "intent": "Create",
+    "http_method": "POST",
+    "route": "/ids",
+    "source_file": "src\\api\\products.js"
+  },
+  {
+    "function": "PUTWishlist",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Update",
+    "domain_entity": "Wishlist",
+    "intent": "Update",
+    "http_method": "PUT",
+    "route": "/wishlist",
+    "source_file": "src\\api\\products.js"
+  },
+  {
+    "function": "DELETEWishlistId",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Delete",
+    "domain_entity": "Wishlist",
+    "intent": "Delete",
+    "http_method": "DELETE",
+    "route": "/wishlist/:id",
+    "source_file": "src\\api\\products.js"
+  },
+  {
+    "function": "PUTCart",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Update",
+    "domain_entity": "Cart",
+    "intent": "Update",
+    "http_method": "PUT",
+    "route": "/cart",
+    "source_file": "src\\api\\products.js"
+  },
+  {
+    "function": "DELETECartId",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Delete",
+    "domain_entity": "Cart",
+    "intent": "Delete",
+    "http_method": "DELETE",
+    "route": "/cart/:id",
+    "source_file": "src\\api\\products.js"
+  },
+  {
+    "function": "GETWhoami",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Response",
+    "calls": [
+      "res\r\n      .status(200).json",
+      "res.status"
+    ],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Whoami",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/whoami",
+    "source_file": "src\\api\\products.js"
+  },
+  {
+    "function": "GetProducts",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Promise",
+    "calls": [
+      "service.GetProducts",
+      "res.status(200).json",
+      "res.status",
+      "res.status(404).json"
+    ],
+    "imports": [
+      "../config",
+      "../services/product-service",
+      "../utils",
+      "./middlewares/auth"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Product",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/",
+    "source_file": "src\\api\\products.js"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "endpoint": "/order",
+    "method": "POST",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/orders",
+    "method": "GET",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/cart",
+    "method": "PUT",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/cart/:id",
+    "method": "DELETE",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/cart",
+    "method": "GET",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/whoami",
+    "method": "GET",
+    "source_file": "api/shopping.js"
+  }
+]

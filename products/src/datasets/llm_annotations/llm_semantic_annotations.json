@@ -1,0 +1,82 @@
+[
+  {
+    "type": "function",
+    "function_fqn": "CreateProduct",
+    "function": "CreateProduct",
+    "intent": "Create",
+    "domain_entity": "Product",
+    "business_role": "Product Create Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "DELETECartId",
+    "function": "DELETECartId",
+    "intent": "Delete",
+    "domain_entity": "Cart",
+    "business_role": "Cart Delete Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "DELETEWishlistId",
+    "function": "DELETEWishlistId",
+    "intent": "Delete",
+    "domain_entity": "Wishlist",
+    "business_role": "Wishlist Delete Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GETWhoami",
+    "function": "GETWhoami",
+    "intent": "Read",
+    "domain_entity": "Whoami",
+    "business_role": "Whoami Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GetProductDescription",
+    "function": "GetProductDescription",
+    "intent": "Read",
+    "domain_entity": "Product",
+    "business_role": "Product Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GetProducts",
+    "function": "GetProducts",
+    "intent": "Read",
+    "domain_entity": "Product",
+    "business_role": "Product Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GetProductsByCategory",
+    "function": "GetProductsByCategory",
+    "intent": "Read",
+    "domain_entity": "Category",
+    "business_role": "Category Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GetSelectedProducts",
+    "function": "GetSelectedProducts",
+    "intent": "Read",
+    "domain_entity": "Product",
+    "business_role": "Product Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "PUTCart",
+    "function": "PUTCart",
+    "intent": "Update",
+    "domain_entity": "Cart",
+    "business_role": "Cart Update Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "PUTWishlist",
+    "function": "PUTWishlist",
+    "intent": "Update",
+    "domain_entity": "Wishlist",
+    "business_role": "Wishlist Update Service"
+  }
+]

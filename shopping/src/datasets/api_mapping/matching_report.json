@@ -1,0 +1,32 @@
+[
+  {
+    "endpoint": "POST /order",
+    "matched_function": "GETOrders",
+    "similarity_score": 0.429
+  },
+  {
+    "endpoint": "GET /orders",
+    "matched_function": "GETOrders",
+    "similarity_score": 0.564
+  },
+  {
+    "endpoint": "PUT /cart",
+    "matched_function": "GETCart",
+    "similarity_score": 0.439
+  },
+  {
+    "endpoint": "DELETE /cart/:id",
+    "matched_function": "DELETECartId",
+    "similarity_score": 0.656
+  },
+  {
+    "endpoint": "GET /cart",
+    "matched_function": "GETCart",
+    "similarity_score": 0.534
+  },
+  {
+    "endpoint": "GET /whoami",
+    "matched_function": "GETWhoami",
+    "similarity_score": 0.585
+  }
+]

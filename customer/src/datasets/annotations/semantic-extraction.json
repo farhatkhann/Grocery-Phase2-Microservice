@@ -1,0 +1,137 @@
+[
+  {
+    "function": "SignUp",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Promise",
+    "calls": [
+      "service.SignUp",
+      "res.json"
+    ],
+    "imports": [
+      "../services/customer-service",
+      "./middlewares/auth",
+      "../utils"
+    ],
+    "business_role": "Create",
+    "domain_entity": "Signup",
+    "intent": "Create",
+    "http_method": "POST",
+    "route": "/signup",
+    "source_file": "src\\api\\customer.js"
+  },
+  {
+    "function": "SignIn",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Promise",
+    "calls": [
+      "service.SignIn",
+      "res.json"
+    ],
+    "imports": [
+      "../services/customer-service",
+      "./middlewares/auth",
+      "../utils"
+    ],
+    "business_role": "Authenticate",
+    "domain_entity": "Login",
+    "intent": "Authenticate",
+    "http_method": "POST",
+    "route": "/login",
+    "source_file": "src\\api\\customer.js"
+  },
+  {
+    "function": "POSTAddress",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../services/customer-service",
+      "./middlewares/auth",
+      "../utils"
+    ],
+    "business_role": "Create",
+    "domain_entity": "Address",
+    "intent": "Create",
+    "http_method": "POST",
+    "route": "/address",
+    "source_file": "src\\api\\customer.js"
+  },
+  {
+    "function": "GETProfile",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../services/customer-service",
+      "./middlewares/auth",
+      "../utils"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Profile",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/profile",
+    "source_file": "src\\api\\customer.js"
+  },
+  {
+    "function": "GETShoppingdetails",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../services/customer-service",
+      "./middlewares/auth",
+      "../utils"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Shoping-details",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/shoping-details",
+    "source_file": "src\\api\\customer.js"
+  },
+  {
+    "function": "GETWishlist",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../services/customer-service",
+      "./middlewares/auth",
+      "../utils"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Wishlist",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/wishlist",
+    "source_file": "src\\api\\customer.js"
+  },
+  {
+    "function": "GETWhoami",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Response",
+    "calls": [
+      "res.status(200).json",
+      "res.status"
+    ],
+    "imports": [
+      "../services/customer-service",
+      "./middlewares/auth",
+      "../utils"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Whoami",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/whoami",
+    "source_file": "src\\api\\customer.js"
+  }
+]

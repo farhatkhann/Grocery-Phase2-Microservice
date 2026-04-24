@@ -1,0 +1,52 @@
+[
+  {
+    "function": "CreateProduct",
+    "cluster_id": "ProductService",
+    "business_role": "Product Create Service"
+  },
+  {
+    "function": "DELETECartId",
+    "cluster_id": "CartService",
+    "business_role": "Cart Delete Service"
+  },
+  {
+    "function": "DELETEWishlistId",
+    "cluster_id": "WishlistService",
+    "business_role": "Wishlist Delete Service"
+  },
+  {
+    "function": "GETWhoami",
+    "cluster_id": "ProductService",
+    "business_role": "Whoami Read Service"
+  },
+  {
+    "function": "GetProductDescription",
+    "cluster_id": "ProductService",
+    "business_role": "Product Read Service"
+  },
+  {
+    "function": "GetProducts",
+    "cluster_id": "ProductService",
+    "business_role": "Product Read Service"
+  },
+  {
+    "function": "GetProductsByCategory",
+    "cluster_id": "ProductService",
+    "business_role": "Category Read Service"
+  },
+  {
+    "function": "GetSelectedProducts",
+    "cluster_id": "ProductService",
+    "business_role": "Product Read Service"
+  },
+  {
+    "function": "PUTCart",
+    "cluster_id": "CartService",
+    "business_role": "Cart Update Service"
+  },
+  {
+    "function": "PUTWishlist",
+    "cluster_id": "WishlistService",
+    "business_role": "Wishlist Update Service"
+  }
+]

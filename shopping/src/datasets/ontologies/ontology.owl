@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:base="http://example.org/monolith#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://example.org/monolith#fn_PUTCart_2">
+    <rdf:type rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:label>PUTCart</rdfs:label>
+    <base:relatesTo rdf:resource="http://example.org/monolith#Cart"/>
+    <base:businessRole rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Update</base:businessRole>
+    <base:intent rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Update</base:intent>
+    <base:httpMethod rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PUT</base:httpMethod>
+    <base:route rdf:datatype="http://www.w3.org/2001/XMLSchema#string">/cart</base:route>
+    <base:sourceFile rdf:datatype="http://www.w3.org/2001/XMLSchema#string">src\api\shopping.js</base:sourceFile>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#fn_GETCart_4">
+    <rdf:type rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:label>GETCart</rdfs:label>
+    <base:relatesTo rdf:resource="http://example.org/monolith#Cart"/>
+    <base:businessRole rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Read</base:businessRole>
+    <base:intent rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Read</base:intent>
+    <base:httpMethod rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GET</base:httpMethod>
+    <base:route rdf:datatype="http://www.w3.org/2001/XMLSchema#string">/cart</base:route>
+    <base:sourceFile rdf:datatype="http://www.w3.org/2001/XMLSchema#string">src\api\shopping.js</base:sourceFile>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#relatesTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>relatesTo</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#businessRole">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>businessRole</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#sourceFile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>sourceFile</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#fn_DELETECartId_3">
+    <rdf:type rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:label>DELETECartId</rdfs:label>
+    <base:relatesTo rdf:resource="http://example.org/monolith#Cart"/>
+    <base:businessRole rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Delete</base:businessRole>
+    <base:intent rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Delete</base:intent>
+    <base:httpMethod rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DELETE</base:httpMethod>
+    <base:route rdf:datatype="http://www.w3.org/2001/XMLSchema#string">/cart/:id</base:route>
+    <base:sourceFile rdf:datatype="http://www.w3.org/2001/XMLSchema#string">src\api\shopping.js</base:sourceFile>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#fn_GETOrders_1">
+    <rdf:type rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:label>GETOrders</rdfs:label>
+    <base:relatesTo rdf:resource="http://example.org/monolith#Order"/>
+    <base:businessRole rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Read</base:businessRole>
+    <base:intent rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Read</base:intent>
+    <base:httpMethod rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GET</base:httpMethod>
+    <base:route rdf:datatype="http://www.w3.org/2001/XMLSchema#string">/orders</base:route>
+    <base:sourceFile rdf:datatype="http://www.w3.org/2001/XMLSchema#string">src\api\shopping.js</base:sourceFile>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#httpMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>httpMethod</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#Function">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Function</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#fn_POSTOrder_0">
+    <rdf:type rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:label>POSTOrder</rdfs:label>
+    <base:relatesTo rdf:resource="http://example.org/monolith#Order"/>
+    <base:businessRole rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Create</base:businessRole>
+    <base:intent rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Create</base:intent>
+    <base:httpMethod rdf:datatype="http://www.w3.org/2001/XMLSchema#string">POST</base:httpMethod>
+    <base:route rdf:datatype="http://www.w3.org/2001/XMLSchema#string">/order</base:route>
+    <base:sourceFile rdf:datatype="http://www.w3.org/2001/XMLSchema#string">src\api\shopping.js</base:sourceFile>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#route">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>route</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#Cart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Cart</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#fn_GETWhoami_5">
+    <rdf:type rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:label>GETWhoami</rdfs:label>
+    <base:relatesTo rdf:resource="http://example.org/monolith#Whoami"/>
+    <base:businessRole rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Read</base:businessRole>
+    <base:intent rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Read</base:intent>
+    <base:httpMethod rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GET</base:httpMethod>
+    <base:route rdf:datatype="http://www.w3.org/2001/XMLSchema#string">/whoami</base:route>
+    <base:sourceFile rdf:datatype="http://www.w3.org/2001/XMLSchema#string">src\api\shopping.js</base:sourceFile>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#intent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/monolith#Function"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:label>intent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#Order">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Order</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/monolith#Whoami">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Whoami</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

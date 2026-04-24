@@ -1,0 +1,44 @@
+[
+  {
+    "endpoint": "/signup",
+    "method": "POST",
+    "business_role": "Auth Create Service",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/login",
+    "method": "POST",
+    "business_role": "Auth Authenticate Service",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/address",
+    "method": "POST",
+    "business_role": "Address Create Service",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/profile",
+    "method": "GET",
+    "business_role": "Profile Read Service",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/shoping-details",
+    "method": "GET",
+    "business_role": "Shoppingdetail Read Service",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/wishlist",
+    "method": "GET",
+    "business_role": "Wishlist Read Service",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/whoami",
+    "method": "GET",
+    "business_role": "Whoami Read Service",
+    "source_file": "api/customer.js"
+  }
+]

@@ -1,0 +1,101 @@
+@prefix base: <http://example.org/monolith#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+base:businessRole a owl:DatatypeProperty ;
+    rdfs:label "businessRole" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:fn_DELETECartId_3 a base:Function ;
+    rdfs:label "DELETECartId" ;
+    base:businessRole "Delete"^^xsd:string ;
+    base:httpMethod "DELETE"^^xsd:string ;
+    base:intent "Delete"^^xsd:string ;
+    base:relatesTo base:Cart ;
+    base:route "/cart/:id"^^xsd:string ;
+    base:sourceFile "src\\api\\shopping.js"^^xsd:string .
+
+base:fn_GETCart_4 a base:Function ;
+    rdfs:label "GETCart" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Cart ;
+    base:route "/cart"^^xsd:string ;
+    base:sourceFile "src\\api\\shopping.js"^^xsd:string .
+
+base:fn_GETOrders_1 a base:Function ;
+    rdfs:label "GETOrders" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Order ;
+    base:route "/orders"^^xsd:string ;
+    base:sourceFile "src\\api\\shopping.js"^^xsd:string .
+
+base:fn_GETWhoami_5 a base:Function ;
+    rdfs:label "GETWhoami" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Whoami ;
+    base:route "/whoami"^^xsd:string ;
+    base:sourceFile "src\\api\\shopping.js"^^xsd:string .
+
+base:fn_POSTOrder_0 a base:Function ;
+    rdfs:label "POSTOrder" ;
+    base:businessRole "Create"^^xsd:string ;
+    base:httpMethod "POST"^^xsd:string ;
+    base:intent "Create"^^xsd:string ;
+    base:relatesTo base:Order ;
+    base:route "/order"^^xsd:string ;
+    base:sourceFile "src\\api\\shopping.js"^^xsd:string .
+
+base:fn_PUTCart_2 a base:Function ;
+    rdfs:label "PUTCart" ;
+    base:businessRole "Update"^^xsd:string ;
+    base:httpMethod "PUT"^^xsd:string ;
+    base:intent "Update"^^xsd:string ;
+    base:relatesTo base:Cart ;
+    base:route "/cart"^^xsd:string ;
+    base:sourceFile "src\\api\\shopping.js"^^xsd:string .
+
+base:httpMethod a owl:DatatypeProperty ;
+    rdfs:label "httpMethod" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:intent a owl:DatatypeProperty ;
+    rdfs:label "intent" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:relatesTo a owl:ObjectProperty ;
+    rdfs:label "relatesTo" ;
+    rdfs:domain base:Function ;
+    rdfs:range owl:Thing .
+
+base:route a owl:DatatypeProperty ;
+    rdfs:label "route" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:sourceFile a owl:DatatypeProperty ;
+    rdfs:label "sourceFile" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:Whoami a owl:Class ;
+    rdfs:label "Whoami" .
+
+base:Order a owl:Class ;
+    rdfs:label "Order" .
+
+base:Cart a owl:Class ;
+    rdfs:label "Cart" .
+
+base:Function a owl:Class ;
+    rdfs:label "Function" .
+

@@ -1,0 +1,37 @@
+[
+  {
+    "endpoint": "/signup",
+    "method": "POST",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/login",
+    "method": "POST",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/address",
+    "method": "POST",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/profile",
+    "method": "GET",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/shoping-details",
+    "method": "GET",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/wishlist",
+    "method": "GET",
+    "source_file": "api/customer.js"
+  },
+  {
+    "endpoint": "/whoami",
+    "method": "GET",
+    "source_file": "api/customer.js"
+  }
+]

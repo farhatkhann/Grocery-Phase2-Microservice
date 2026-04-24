@@ -1,0 +1,37 @@
+[
+  {
+    "endpoint": "POST /signup",
+    "matched_function": "SignUp",
+    "similarity_score": 0.282
+  },
+  {
+    "endpoint": "POST /login",
+    "matched_function": "SignIn",
+    "similarity_score": 0.336
+  },
+  {
+    "endpoint": "POST /address",
+    "matched_function": "POSTAddress",
+    "similarity_score": 0.428
+  },
+  {
+    "endpoint": "GET /profile",
+    "matched_function": "GETProfile",
+    "similarity_score": 0.682
+  },
+  {
+    "endpoint": "GET /shoping-details",
+    "matched_function": "GETShoppingdetails",
+    "similarity_score": 0.516
+  },
+  {
+    "endpoint": "GET /wishlist",
+    "matched_function": "GETWishlist",
+    "similarity_score": 0.709
+  },
+  {
+    "endpoint": "GET /whoami",
+    "matched_function": "GETWhoami",
+    "similarity_score": 0.585
+  }
+]

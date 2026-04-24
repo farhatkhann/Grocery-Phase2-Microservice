@@ -1,0 +1,23 @@
+create a folder datasets in src (src/datasets)
+npm install tree-sitter tree-sitter-javascript
+node src/run-parser.js
+node src/sementic-analyzer.mjs
+python -m pip install rdflib
+pip install networkx matplotlib
+create a folder "ontologies" inside datasets (src/datasets/ontologies)
+python build-ontology.py
+python static-graph.py
+python sementic-graph.py
+
+
+
+create requirements.txt and add:
+rdflib
+networkx
+matplotlib
+numpy 
+sentence-transformers 
+scikit-learn
+sentence-transformers 
+hdbscan 
+umap-learn

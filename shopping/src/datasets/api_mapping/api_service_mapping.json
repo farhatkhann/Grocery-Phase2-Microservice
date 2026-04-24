@@ -1,0 +1,38 @@
+[
+  {
+    "endpoint": "/order",
+    "method": "POST",
+    "business_role": "Order Read Service",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/orders",
+    "method": "GET",
+    "business_role": "Order Read Service",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/cart",
+    "method": "PUT",
+    "business_role": "Cart Read Service",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/cart/:id",
+    "method": "DELETE",
+    "business_role": "Cart Delete Service",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/cart",
+    "method": "GET",
+    "business_role": "Cart Read Service",
+    "source_file": "api/shopping.js"
+  },
+  {
+    "endpoint": "/whoami",
+    "method": "GET",
+    "business_role": "Whoami Read Service",
+    "source_file": "api/shopping.js"
+  }
+]

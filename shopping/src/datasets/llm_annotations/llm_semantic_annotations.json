@@ -1,0 +1,50 @@
+[
+  {
+    "type": "function",
+    "function_fqn": "DELETECartId",
+    "function": "DELETECartId",
+    "intent": "Delete",
+    "domain_entity": "Cart",
+    "business_role": "Cart Delete Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GETCart",
+    "function": "GETCart",
+    "intent": "Read",
+    "domain_entity": "Cart",
+    "business_role": "Cart Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GETOrders",
+    "function": "GETOrders",
+    "intent": "Read",
+    "domain_entity": "Order",
+    "business_role": "Order Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GETWhoami",
+    "function": "GETWhoami",
+    "intent": "Read",
+    "domain_entity": "Whoami",
+    "business_role": "Whoami Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "POSTOrder",
+    "function": "POSTOrder",
+    "intent": "Create",
+    "domain_entity": "Order",
+    "business_role": "Order Create Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "PUTCart",
+    "function": "PUTCart",
+    "intent": "Update",
+    "domain_entity": "Cart",
+    "business_role": "Cart Update Service"
+  }
+]

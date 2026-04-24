@@ -1,0 +1,52 @@
+[
+  {
+    "endpoint": "/product/create",
+    "method": "POST",
+    "source_file": "api/products.js"
+  },
+  {
+    "endpoint": "/category/:type",
+    "method": "GET",
+    "source_file": "api/products.js"
+  },
+  {
+    "endpoint": "/:id",
+    "method": "GET",
+    "source_file": "api/products.js"
+  },
+  {
+    "endpoint": "/ids",
+    "method": "POST",
+    "source_file": "api/products.js"
+  },
+  {
+    "endpoint": "/wishlist",
+    "method": "PUT",
+    "source_file": "api/products.js"
+  },
+  {
+    "endpoint": "/wishlist/:id",
+    "method": "DELETE",
+    "source_file": "api/products.js"
+  },
+  {
+    "endpoint": "/cart",
+    "method": "PUT",
+    "source_file": "api/products.js"
+  },
+  {
+    "endpoint": "/cart/:id",
+    "method": "DELETE",
+    "source_file": "api/products.js"
+  },
+  {
+    "endpoint": "/whoami",
+    "method": "GET",
+    "source_file": "api/products.js"
+  },
+  {
+    "endpoint": "/",
+    "method": "GET",
+    "source_file": "api/products.js"
+  }
+]

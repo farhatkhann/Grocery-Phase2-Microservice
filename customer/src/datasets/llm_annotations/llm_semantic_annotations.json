@@ -1,0 +1,58 @@
+[
+  {
+    "type": "function",
+    "function_fqn": "GETProfile",
+    "function": "GETProfile",
+    "intent": "Read",
+    "domain_entity": "Profile",
+    "business_role": "Profile Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GETShoppingdetails",
+    "function": "GETShoppingdetails",
+    "intent": "Read",
+    "domain_entity": "Shoppingdetail",
+    "business_role": "Shoppingdetail Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GETWhoami",
+    "function": "GETWhoami",
+    "intent": "Read",
+    "domain_entity": "Whoami",
+    "business_role": "Whoami Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "GETWishlist",
+    "function": "GETWishlist",
+    "intent": "Read",
+    "domain_entity": "Wishlist",
+    "business_role": "Wishlist Read Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "POSTAddress",
+    "function": "POSTAddress",
+    "intent": "Create",
+    "domain_entity": "Address",
+    "business_role": "Address Create Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "SignIn",
+    "function": "SignIn",
+    "intent": "Authenticate",
+    "domain_entity": "Auth",
+    "business_role": "Auth Authenticate Service"
+  },
+  {
+    "type": "function",
+    "function_fqn": "SignUp",
+    "function": "SignUp",
+    "intent": "Create",
+    "domain_entity": "Auth",
+    "business_role": "Auth Create Service"
+  }
+]

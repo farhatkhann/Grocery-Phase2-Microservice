@@ -1,0 +1,16 @@
+{
+  "ProfileService": {
+    "Ca": 0,
+    "Ce": 0,
+    "Instability": 0,
+    "Cohesion": 0.8,
+    "Depends_On": []
+  },
+  "AuthService": {
+    "Ca": 0,
+    "Ce": 0,
+    "Instability": 0,
+    "Cohesion": 0.6,
+    "Depends_On": []
+  }
+}

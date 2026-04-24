@@ -1,0 +1,52 @@
+[
+  {
+    "endpoint": "POST /product/create",
+    "matched_function": "CreateProduct",
+    "similarity_score": 0.668
+  },
+  {
+    "endpoint": "GET /category/:type",
+    "matched_function": "GetProductsByCategory",
+    "similarity_score": 0.407
+  },
+  {
+    "endpoint": "GET /:id",
+    "matched_function": "GETWhoami",
+    "similarity_score": 0.191
+  },
+  {
+    "endpoint": "POST /ids",
+    "matched_function": "GETWhoami",
+    "similarity_score": 0.129
+  },
+  {
+    "endpoint": "PUT /wishlist",
+    "matched_function": "PUTWishlist",
+    "similarity_score": 0.675
+  },
+  {
+    "endpoint": "DELETE /wishlist/:id",
+    "matched_function": "DELETEWishlistId",
+    "similarity_score": 0.783
+  },
+  {
+    "endpoint": "PUT /cart",
+    "matched_function": "PUTCart",
+    "similarity_score": 0.434
+  },
+  {
+    "endpoint": "DELETE /cart/:id",
+    "matched_function": "DELETECartId",
+    "similarity_score": 0.656
+  },
+  {
+    "endpoint": "GET /whoami",
+    "matched_function": "GETWhoami",
+    "similarity_score": 0.585
+  },
+  {
+    "endpoint": "GET /",
+    "matched_function": "GETWhoami",
+    "similarity_score": 0.234
+  }
+]

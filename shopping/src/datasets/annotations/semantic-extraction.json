@@ -1,0 +1,119 @@
+[
+  {
+    "function": "POSTOrder",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../services/shopping-service",
+      "../utils",
+      "./middlewares/auth",
+      "../config"
+    ],
+    "business_role": "Create",
+    "domain_entity": "Order",
+    "intent": "Create",
+    "http_method": "POST",
+    "route": "/order",
+    "source_file": "src\\api\\shopping.js"
+  },
+  {
+    "function": "GETOrders",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../services/shopping-service",
+      "../utils",
+      "./middlewares/auth",
+      "../config"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Order",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/orders",
+    "source_file": "src\\api\\shopping.js"
+  },
+  {
+    "function": "PUTCart",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../services/shopping-service",
+      "../utils",
+      "./middlewares/auth",
+      "../config"
+    ],
+    "business_role": "Update",
+    "domain_entity": "Cart",
+    "intent": "Update",
+    "http_method": "PUT",
+    "route": "/cart",
+    "source_file": "src\\api\\shopping.js"
+  },
+  {
+    "function": "DELETECartId",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../services/shopping-service",
+      "../utils",
+      "./middlewares/auth",
+      "../config"
+    ],
+    "business_role": "Delete",
+    "domain_entity": "Cart",
+    "intent": "Delete",
+    "http_method": "DELETE",
+    "route": "/cart/:id",
+    "source_file": "src\\api\\shopping.js"
+  },
+  {
+    "function": "GETCart",
+    "class": null,
+    "signature": "()",
+    "return_type": "void",
+    "calls": [],
+    "imports": [
+      "../services/shopping-service",
+      "../utils",
+      "./middlewares/auth",
+      "../config"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Cart",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/cart",
+    "source_file": "src\\api\\shopping.js"
+  },
+  {
+    "function": "GETWhoami",
+    "class": null,
+    "signature": "(req, res, next)",
+    "return_type": "Response",
+    "calls": [
+      "res.status(200).json",
+      "res.status"
+    ],
+    "imports": [
+      "../services/shopping-service",
+      "../utils",
+      "./middlewares/auth",
+      "../config"
+    ],
+    "business_role": "Read",
+    "domain_entity": "Whoami",
+    "intent": "Read",
+    "http_method": "GET",
+    "route": "/whoami",
+    "source_file": "src\\api\\shopping.js"
+  }
+]

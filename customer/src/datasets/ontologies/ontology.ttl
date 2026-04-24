@@ -1,0 +1,122 @@
+@prefix base: <http://example.org/monolith#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+base:businessRole a owl:DatatypeProperty ;
+    rdfs:label "businessRole" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:fn_GETProfile_3 a base:Function ;
+    rdfs:label "GETProfile" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Profile ;
+    base:route "/profile"^^xsd:string ;
+    base:sourceFile "src\\api\\customer.js"^^xsd:string .
+
+base:fn_GETShoppingdetails_4 a base:Function ;
+    rdfs:label "GETShoppingdetails" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Shoping-details ;
+    base:route "/shoping-details"^^xsd:string ;
+    base:sourceFile "src\\api\\customer.js"^^xsd:string .
+
+base:fn_GETWhoami_6 a base:Function ;
+    rdfs:label "GETWhoami" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Whoami ;
+    base:route "/whoami"^^xsd:string ;
+    base:sourceFile "src\\api\\customer.js"^^xsd:string .
+
+base:fn_GETWishlist_5 a base:Function ;
+    rdfs:label "GETWishlist" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Wishlist ;
+    base:route "/wishlist"^^xsd:string ;
+    base:sourceFile "src\\api\\customer.js"^^xsd:string .
+
+base:fn_POSTAddress_2 a base:Function ;
+    rdfs:label "POSTAddress" ;
+    base:businessRole "Create"^^xsd:string ;
+    base:httpMethod "POST"^^xsd:string ;
+    base:intent "Create"^^xsd:string ;
+    base:relatesTo base:Address ;
+    base:route "/address"^^xsd:string ;
+    base:sourceFile "src\\api\\customer.js"^^xsd:string .
+
+base:fn_SignIn_1 a base:Function ;
+    rdfs:label "SignIn" ;
+    base:businessRole "Authenticate"^^xsd:string ;
+    base:httpMethod "POST"^^xsd:string ;
+    base:intent "Authenticate"^^xsd:string ;
+    base:relatesTo base:Login ;
+    base:route "/login"^^xsd:string ;
+    base:sourceFile "src\\api\\customer.js"^^xsd:string .
+
+base:fn_SignUp_0 a base:Function ;
+    rdfs:label "SignUp" ;
+    base:businessRole "Create"^^xsd:string ;
+    base:httpMethod "POST"^^xsd:string ;
+    base:intent "Create"^^xsd:string ;
+    base:relatesTo base:Signup ;
+    base:route "/signup"^^xsd:string ;
+    base:sourceFile "src\\api\\customer.js"^^xsd:string .
+
+base:httpMethod a owl:DatatypeProperty ;
+    rdfs:label "httpMethod" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:intent a owl:DatatypeProperty ;
+    rdfs:label "intent" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:relatesTo a owl:ObjectProperty ;
+    rdfs:label "relatesTo" ;
+    rdfs:domain base:Function ;
+    rdfs:range owl:Thing .
+
+base:route a owl:DatatypeProperty ;
+    rdfs:label "route" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:sourceFile a owl:DatatypeProperty ;
+    rdfs:label "sourceFile" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:Address a owl:Class ;
+    rdfs:label "Address" .
+
+base:Login a owl:Class ;
+    rdfs:label "Login" .
+
+base:Profile a owl:Class ;
+    rdfs:label "Profile" .
+
+base:Shoping-details a owl:Class ;
+    rdfs:label "Shoping-details" .
+
+base:Signup a owl:Class ;
+    rdfs:label "Signup" .
+
+base:Whoami a owl:Class ;
+    rdfs:label "Whoami" .
+
+base:Wishlist a owl:Class ;
+    rdfs:label "Wishlist" .
+
+base:Function a owl:Class ;
+    rdfs:label "Function" .
+

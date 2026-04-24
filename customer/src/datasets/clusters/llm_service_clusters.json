@@ -1,0 +1,37 @@
+[
+  {
+    "function": "GETProfile",
+    "cluster_id": "ProfileService",
+    "business_role": "Profile Read Service"
+  },
+  {
+    "function": "GETShoppingdetails",
+    "cluster_id": "ProfileService",
+    "business_role": "Shoppingdetail Read Service"
+  },
+  {
+    "function": "GETWhoami",
+    "cluster_id": "ProfileService",
+    "business_role": "Whoami Read Service"
+  },
+  {
+    "function": "GETWishlist",
+    "cluster_id": "ProfileService",
+    "business_role": "Wishlist Read Service"
+  },
+  {
+    "function": "POSTAddress",
+    "cluster_id": "AuthService",
+    "business_role": "Address Create Service"
+  },
+  {
+    "function": "SignIn",
+    "cluster_id": "AuthService",
+    "business_role": "Auth Authenticate Service"
+  },
+  {
+    "function": "SignUp",
+    "cluster_id": "AuthService",
+    "business_role": "Auth Create Service"
+  }
+]

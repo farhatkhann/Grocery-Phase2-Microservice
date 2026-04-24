@@ -1,0 +1,32 @@
+[
+  {
+    "function": "DELETECartId",
+    "cluster_id": "CartService",
+    "business_role": "Cart Delete Service"
+  },
+  {
+    "function": "GETCart",
+    "cluster_id": "CartService",
+    "business_role": "Cart Read Service"
+  },
+  {
+    "function": "GETOrders",
+    "cluster_id": "OrderService",
+    "business_role": "Order Read Service"
+  },
+  {
+    "function": "GETWhoami",
+    "cluster_id": "UnassignedService",
+    "business_role": "Whoami Read Service"
+  },
+  {
+    "function": "POSTOrder",
+    "cluster_id": "OrderService",
+    "business_role": "Order Create Service"
+  },
+  {
+    "function": "PUTCart",
+    "cluster_id": "CartService",
+    "business_role": "Cart Update Service"
+  }
+]

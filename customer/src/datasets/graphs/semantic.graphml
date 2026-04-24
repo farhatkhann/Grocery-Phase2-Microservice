@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d3" for="node" attr.name="intent" attr.type="string" />
+  <key id="d2" for="node" attr.name="name" attr.type="string" />
+  <key id="d1" for="node" attr.name="node_type" attr.type="string" />
+  <key id="d0" for="graph" attr.name="name" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="FUNC::SignUp">
+      <data key="d1">Function</data>
+      <data key="d2">SignUp</data>
+      <data key="d3">Create</data>
+    </node>
+    <node id="ENTITY::Signup">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Signup</data>
+    </node>
+    <node id="ROLE::Create">
+      <data key="d1">BusinessRole</data>
+      <data key="d2">Create</data>
+    </node>
+    <node id="FUNC::SignIn">
+      <data key="d1">Function</data>
+      <data key="d2">SignIn</data>
+      <data key="d3">Authenticate</data>
+    </node>
+    <node id="ENTITY::Login">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Login</data>
+    </node>
+    <node id="ROLE::Authenticate">
+      <data key="d1">BusinessRole</data>
+      <data key="d2">Authenticate</data>
+    </node>
+    <node id="FUNC::POSTAddress">
+      <data key="d1">Function</data>
+      <data key="d2">POSTAddress</data>
+      <data key="d3">Create</data>
+    </node>
+    <node id="ENTITY::Address">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Address</data>
+    </node>
+    <node id="FUNC::GETProfile">
+      <data key="d1">Function</data>
+      <data key="d2">GETProfile</data>
+      <data key="d3">Read</data>
+    </node>
+    <node id="ENTITY::Profile">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Profile</data>
+    </node>
+    <node id="ROLE::Read">
+      <data key="d1">BusinessRole</data>
+      <data key="d2">Read</data>
+    </node>
+    <node id="FUNC::GETShoppingdetails">
+      <data key="d1">Function</data>
+      <data key="d2">GETShoppingdetails</data>
+      <data key="d3">Read</data>
+    </node>
+    <node id="ENTITY::Shoping-details">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Shoping-details</data>
+    </node>
+    <node id="FUNC::GETWishlist">
+      <data key="d1">Function</data>
+      <data key="d2">GETWishlist</data>
+      <data key="d3">Read</data>
+    </node>
+    <node id="ENTITY::Wishlist">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Wishlist</data>
+    </node>
+    <node id="FUNC::GETWhoami">
+      <data key="d1">Function</data>
+      <data key="d2">GETWhoami</data>
+      <data key="d3">Read</data>
+    </node>
+    <node id="ENTITY::Whoami">
+      <data key="d1">DomainEntity</data>
+      <data key="d2">Whoami</data>
+    </node>
+    <edge source="FUNC::SignUp" target="ENTITY::Signup" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::SignUp" target="ROLE::Create" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::SignIn" target="ENTITY::Login" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::SignIn" target="ROLE::Authenticate" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::POSTAddress" target="ENTITY::Address" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::POSTAddress" target="ROLE::Create" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::GETProfile" target="ENTITY::Profile" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::GETProfile" target="ROLE::Read" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::GETShoppingdetails" target="ENTITY::Shoping-details" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::GETShoppingdetails" target="ROLE::Read" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::GETWishlist" target="ENTITY::Wishlist" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::GETWishlist" target="ROLE::Read" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <edge source="FUNC::GETWhoami" target="ENTITY::Whoami" id="0">
+      <data key="d4">OPERATES_ON</data>
+    </edge>
+    <edge source="FUNC::GETWhoami" target="ROLE::Read" id="0">
+      <data key="d4">IMPLEMENTS</data>
+    </edge>
+    <data key="d0">SemanticGraph</data>
+  </graph>
+</graphml>

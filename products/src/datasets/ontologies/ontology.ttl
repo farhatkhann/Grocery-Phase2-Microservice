@@ -1,0 +1,149 @@
+@prefix base: <http://example.org/monolith#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+base:businessRole a owl:DatatypeProperty ;
+    rdfs:label "businessRole" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:fn_CreateProduct_0 a base:Function ;
+    rdfs:label "CreateProduct" ;
+    base:businessRole "Create"^^xsd:string ;
+    base:httpMethod "POST"^^xsd:string ;
+    base:intent "Create"^^xsd:string ;
+    base:relatesTo base:Product ;
+    base:route "/product/create"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:fn_DELETECartId_7 a base:Function ;
+    rdfs:label "DELETECartId" ;
+    base:businessRole "Delete"^^xsd:string ;
+    base:httpMethod "DELETE"^^xsd:string ;
+    base:intent "Delete"^^xsd:string ;
+    base:relatesTo base:Cart ;
+    base:route "/cart/:id"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:fn_DELETEWishlistId_5 a base:Function ;
+    rdfs:label "DELETEWishlistId" ;
+    base:businessRole "Delete"^^xsd:string ;
+    base:httpMethod "DELETE"^^xsd:string ;
+    base:intent "Delete"^^xsd:string ;
+    base:relatesTo base:Wishlist ;
+    base:route "/wishlist/:id"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:fn_GETWhoami_8 a base:Function ;
+    rdfs:label "GETWhoami" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Whoami ;
+    base:route "/whoami"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:fn_GetProductDescription_2 a base:Function ;
+    rdfs:label "GetProductDescription" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Common ;
+    base:route "/:id"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:fn_GetProductsByCategory_1 a base:Function ;
+    rdfs:label "GetProductsByCategory" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Category ;
+    base:route "/category/:type"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:fn_GetProducts_9 a base:Function ;
+    rdfs:label "GetProducts" ;
+    base:businessRole "Read"^^xsd:string ;
+    base:httpMethod "GET"^^xsd:string ;
+    base:intent "Read"^^xsd:string ;
+    base:relatesTo base:Product ;
+    base:route "/"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:fn_GetSelectedProducts_3 a base:Function ;
+    rdfs:label "GetSelectedProducts" ;
+    base:businessRole "Create"^^xsd:string ;
+    base:httpMethod "POST"^^xsd:string ;
+    base:intent "Create"^^xsd:string ;
+    base:relatesTo base:Ids ;
+    base:route "/ids"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:fn_PUTCart_6 a base:Function ;
+    rdfs:label "PUTCart" ;
+    base:businessRole "Update"^^xsd:string ;
+    base:httpMethod "PUT"^^xsd:string ;
+    base:intent "Update"^^xsd:string ;
+    base:relatesTo base:Cart ;
+    base:route "/cart"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:fn_PUTWishlist_4 a base:Function ;
+    rdfs:label "PUTWishlist" ;
+    base:businessRole "Update"^^xsd:string ;
+    base:httpMethod "PUT"^^xsd:string ;
+    base:intent "Update"^^xsd:string ;
+    base:relatesTo base:Wishlist ;
+    base:route "/wishlist"^^xsd:string ;
+    base:sourceFile "src\\api\\products.js"^^xsd:string .
+
+base:httpMethod a owl:DatatypeProperty ;
+    rdfs:label "httpMethod" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:intent a owl:DatatypeProperty ;
+    rdfs:label "intent" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:relatesTo a owl:ObjectProperty ;
+    rdfs:label "relatesTo" ;
+    rdfs:domain base:Function ;
+    rdfs:range owl:Thing .
+
+base:route a owl:DatatypeProperty ;
+    rdfs:label "route" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:sourceFile a owl:DatatypeProperty ;
+    rdfs:label "sourceFile" ;
+    rdfs:domain base:Function ;
+    rdfs:range xsd:string .
+
+base:Category a owl:Class ;
+    rdfs:label "Category" .
+
+base:Common a owl:Class ;
+    rdfs:label "Common" .
+
+base:Ids a owl:Class ;
+    rdfs:label "Ids" .
+
+base:Whoami a owl:Class ;
+    rdfs:label "Whoami" .
+
+base:Cart a owl:Class ;
+    rdfs:label "Cart" .
+
+base:Product a owl:Class ;
+    rdfs:label "Product" .
+
+base:Wishlist a owl:Class ;
+    rdfs:label "Wishlist" .
+
+base:Function a owl:Class ;
+    rdfs:label "Function" .
+
